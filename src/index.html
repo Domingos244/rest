@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R&D Restaurante</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGO -->
+    <img src="./img/logo-restaurante.png" alt="Logo do restaurante R&D" class="logo">
+
+    <!-- HERO -->
+    <section class="fundo">
+        <div class="cardapio">
+            <h1>Cardápio</h1>
+
+            <p class="sub-titulo">
+                Sabor que marca momentos.<br>
+                Tradição e sabor em cada prato.<br>
+                Onde o sabor encontra a excelência.
+            </p>
+
+            <a href="#menu" class="btn-cardapio">
+                Ver Cardápio
+            </a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CARDÁPIO -->
+    <section id="menu" class="secao-cardapio">
+
+        <h2>Nosso Cardápio</h2>
+
+        <!-- BOTÕES DE FILTRO -->
+        <div class="filtro-categorias">
+            <button class="btn-filtro ativo" data-categoria="prato">Pratos</button>
+            <button class="btn-filtro" data-categoria="bebida">Bebidas</button>
+            <button class="btn-filtro" data-categoria="porcao">Porções</button>
+            <button class="btn-filtro" data-categoria="lanche">Lanches</button>
+            <button class="btn-filtro" data-categoria="sobremesa">Sobremesas</button>
+        </div>
+
+        <div class="grid-pratos">
+
+            <!-- Picanha -->
+            <article class="prato" data-categoria="prato">
+                <img src="./img/picanha.png" alt="Picanha Argentina">
+                <div class="info">
+                    <div class="titulo-preco">
+                        <h3>Picanha Argentina</h3>
+                        <span class="preco">R$ 89</span>
+                    </div>
+                    <p class="descricao-curta">
+                        Arroz, batatas fritas crocantes e salada caesar fresca.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Contra Filé -->
+            <article class="prato" data-categoria="prato">
+                <img src="./img/contra-file.png" alt="Contra Filé">
+                <div class="info">
+                    <div class="titulo-preco">
+                        <h3> Contra filé </h3>
+                        <span class="preco">R$ 50</span>
+                    </div>
+                    <p class="descricao-curta">
+                        Arroz, batata frita dourada e salada da casa.
+                    </p>
+
+                </div>
+            </article>
+
+            <!-- Strogonoff -->
+            <article class="prato" data-categoria="prato">
+                <img src="./img/strogonoffe.png" alt="Strogonoff">
+                <div class="info">
+                    <div class="titulo-preco">
+                        <h3> Strogonoffe </h3>
+                        <span class="preco">R$ 50</span>
+                    </div>
+                    <p class="descricao-curta">
+                        Contra filé, com molho cremoso, arroz e batata palha.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Macarrão -->
+            <article class="prato" data-categoria="prato">
+                <img src="./img/macarrao-ao-molho-branco.png" alt="Macarrão ao molho branco">
+                <div class="info">
+                    <div class="titulo-preco">
+                        <h3>Macarrão ao molho branco</h3>
+                        <span class="preco">R$50</span>
+                    </div>
+                    <p class="descricao-curta">
+                        Massa al dente ao molho branco cremoso com toque de parmesão.
+
+                    </p>
+                </div>
+            </article>
+
+
+            <article class="prato" data-categoria="bebida">
+                <img src="./img/drink_1.png" alt="coca-cola">
+                <div class="info">
+                    <h3>Coca cola</h3>
+
+                    <p class="descricao-curta">
+                        Refrigerante gelado servido em lata 350ml.
+                    </p>
+
+                    <span class="preco">R$ 10</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="bebida">
+                <img src="./img/drink_3.png" alt="sucos">
+                <div class="info">
+                    <h3> Sucos</h3>
+
+                    <p class="descricao-curta">
+                        Sucos naturais de maracujá, abacaxi, limão, manga ou laranja.
+                    </p>
+
+                    <span class="preco">R$ 10</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="bebida">
+                <img src="./img/guarana.png" alt="guarana">
+                <div class="info">
+                    <h3> Guarana</h3>
+
+                    <p class="descricao-curta">
+                        Refrigerante gelado servido em lata 350ml.
+                    </p>
+
+                    <span class="preco">R$ 10</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="bebida">
+                <img src="./img/drink_4.png" alt="cafe">
+                <div class="info">
+                    <h3> Cafe expresso</h3>
+
+                    <p class="descricao-curta">
+                        Café expresso encorpado, aroma intenso e sabor marcante.
+
+                    </p>
+
+                    <span class="preco">R$ 15</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="porcao">
+                <img src="./img/porçao-batata.png" alt="batata">
+                <div class="info">
+                    <h3> Batata frita</h3>
+
+                    <p class="descricao-curta">
+                        Batatas crocantes por fora e macias por dentro.
+                    </p>
+
+                    <span class="preco">R$ 30</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="porcao">
+                <img src="./img/batata-bacon.png" alt="bacon">
+                <div class="info">
+                    <h3> Batata frita com bacon</h3>
+
+                    <p class="descricao-curta">
+                        Batatas fritas cobertas com bacon crocante e toque especial da casa.
+
+                    </p>
+
+                    <span class="preco">R$ 30</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="porcao">
+                <img src="./img/nugts.png" alt="nugts">
+                <div class="info">
+                    <h3> Nugget </h3>
+
+                    <p class="descricao-curta">
+                        Nuggets dourados e crocantes, acompanhados de molho especial.
+
+                    </p>
+
+                    <span class="preco">R$ 45</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="porcao">
+                <img src="./img/onion-rings.png" alt="onion">
+                <div class="info">
+                    <h3> Onion rings</h3>
+
+                    <p class="descricao-curta">
+                        Anéis de cebola temperado e empanados e fritos até ficarem dourados.
+                    </p>
+                    
+
+                    <span class="preco">R$ 40</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="lanche">
+                <img src="./img/hanburguer.png" alt="hamburger">
+                <div class="info">
+                    <h3> Hamburger artesanal</h3>
+
+                    <p class="descricao-curta">
+                        Pão macio, hambúrguer suculento e ingredientes frescos.
+                    </p>
+
+                    <span class="preco">R$ 30</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="lanche">
+                <img src="./img/bacon.png" alt="hamburger bacon">
+                <div class="info">
+                    <h3> Hamburger artesanal de bacon</h3>
+
+                    <p class="descricao-curta">
+                        Hambúrguer artesanal com bacon crocante e queijo derretido.
+
+                    </p>
+
+                    <span class="preco">R$ 45</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="lanche">
+                <img src="./img/vegetariano.png" alt="vegetariano">
+                <div class="info">
+                    <h3> Hamburger vegetariano </h3>
+
+                    <p class="descricao-curta">
+                        Hambúrguer vegetal temperado com ingredientes frescos e selecionados.
+
+                    </p>
+
+                    <span class="preco">R$ 35</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="sobremesa">
+                <img src="./img/torta-limao.png" alt="torta">
+                <div class="info">
+                    <h3> Torta de limão</h3>
+
+                    <p class="descricao-curta">
+                        Massa crocante com creme de limão suave e cobertura delicada.
+
+                    </p>
+                    <span class="preco">R$ 18</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="sobremesa">
+                <img src="./img/sorvete.png" alt="sorvete">
+                <div class="info">
+                    <h3> Sorvete</h3>
+
+                    <p class="descricao-curta">
+                        Sorvete cremoso de chocolate meio amargo ou creme.
+                    </p>
+                    <span class="preco">R$ 16</span>
+                </div>
+            </article>
+
+            <article class="prato" data-categoria="sobremesa">
+                <img src="./img/pudin.png" alt="Pudim">
+                <div class="info">
+                    <h3>Pudim Gourmet</h3>
+
+                    
+                    <p class="descricao-curta">
+                        Pudim cremoso com calda de caramelo artesanal.
+                    </p>
+                  
+                    <span class="preco">R$ 18</span>
+                </div>
+            </article>
+
+
+        </div>
+
+    </section>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
